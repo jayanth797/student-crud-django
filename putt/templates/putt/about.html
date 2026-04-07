@@ -15,7 +15,10 @@
 <nav>
     <a href="/">Home</a>
     <a href="/add/">Add Student</a>
-    <a href="/logout/">Logout</a>
+    <form method="POST" action="{% url 'logout' %}" style="display:inline;">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
 </nav>
 </nav>
 
